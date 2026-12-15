@@ -1,4 +1,5 @@
-﻿# Drone Live Video Streaming Pipeline (v1: Laptop Webcam)
+﻿
+# Drone Live Video Streaming Pipeline (v1: Laptop Webcam)
 
 Low-latency live video streaming built for a drone project. Version 1 captures a Windows laptop webcam, encodes to H.264 via FFmpeg, and publishes RTSP/TCP to an AWS EC2 MediaMTX server.
 
@@ -16,3 +17,6 @@ Low-latency live video streaming built for a drone project. Version 1 captures a
    python control\launcher.py
 
 3. Open browser: http://13.127.106.202:8889/drone/
+
+
+
