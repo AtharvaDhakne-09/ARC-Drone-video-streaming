@@ -1,0 +1,17 @@
+﻿{
+  "server_ip": "13.127.106.202",
+  "rtsp_port": 8554,
+  "webrtc_port": 8889,
+  "path": "drone",
+  "ffmpeg_path": "C:\\ffmpeg\\ffmpeg\\bin\\ffmpeg.exe",
+  "ssh_key": "C:\\Users\\Atharva Dhakne\\Downloads\\drone-streaming-key.pem",
+  "ssh_user": "ubuntu",
+  "local_tunnel_port": 18554,
+  "video": {
+    "size": "640x360",
+    "fps": 30,
+    "bitrate": "800k",
+    "maxrate": "1000k",
+    "bufsize": "200k"
+  }
+}

@@ -1,0 +1,11 @@
+﻿# Private keys - NEVER commit
+*.pem
+*.key
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Logs
+*.log
